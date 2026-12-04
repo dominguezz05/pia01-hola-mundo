@@ -9,3 +9,12 @@ Este repositorio corresponde a la actividad **PIA01**, enfocada en crear un perf
 ## Ejecución del script
 ```bash
 python hola_mundo.py
+```
+
+---
+
+### 2. Código para el archivo "Hola Mundo" en Python
+Crea un archivo llamado `hola_mundo.py` dentro de tu repositorio y escribe:
+
+```python
+print("Hola Mundo")
